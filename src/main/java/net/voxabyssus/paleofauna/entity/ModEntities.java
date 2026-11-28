@@ -8,6 +8,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.voxabyssus.paleofauna.Paleofauna;
 import net.voxabyssus.paleofauna.entity.custom.IchthyosaurusCommunisEntity;
+import net.voxabyssus.paleofauna.entity.custom.TylosaurusProrigerEntity;
 
 public class ModEntities {
     public static final DeferredRegister<EntityType<?>> ENTITY_TYPES =
@@ -16,6 +17,10 @@ public class ModEntities {
     public static final RegistryObject<EntityType<IchthyosaurusCommunisEntity>> ICHTHYOSAURUS_COMMUNIS =
             ENTITY_TYPES.register("ichthyosaurus_communis", () -> EntityType.Builder.of(IchthyosaurusCommunisEntity::new, MobCategory.WATER_CREATURE)
                     .sized(2f, 1f).build("ichthyosaurus_communis"));
+
+    public static final RegistryObject<EntityType<TylosaurusProrigerEntity>> TYLOSAURUS_PRORIGER =
+            ENTITY_TYPES.register("tylosaurus_proriger", () -> EntityType.Builder.of(TylosaurusProrigerEntity::new, MobCategory.WATER_CREATURE)
+                    .sized(2f, 1f).build("tylosaurus_proriger"));
 
     public static void register(IEventBus eventBus) {
         ENTITY_TYPES.register(eventBus);

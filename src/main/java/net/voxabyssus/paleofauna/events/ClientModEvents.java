@@ -7,6 +7,7 @@ import net.minecraftforge.fml.common.Mod;
 import net.voxabyssus.paleofauna.Paleofauna;
 import net.voxabyssus.paleofauna.entity.ModEntities;
 import net.voxabyssus.paleofauna.entity.client.IchthyosaurusCommunisRenderer;
+import net.voxabyssus.paleofauna.entity.client.TylosaurusProrigerRenderer;
 
 @Mod.EventBusSubscriber(
         modid = Paleofauna.MOD_ID,
@@ -19,6 +20,10 @@ public class ClientModEvents {
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(
                 ModEntities.ICHTHYOSAURUS_COMMUNIS.get(), IchthyosaurusCommunisRenderer::new
+        );
+
+        event.registerEntityRenderer(
+                ModEntities.TYLOSAURUS_PRORIGER.get(), TylosaurusProrigerRenderer::new
         );
     }
 }

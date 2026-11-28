@@ -6,6 +6,7 @@ import net.minecraftforge.fml.common.Mod;
 import net.voxabyssus.paleofauna.Paleofauna;
 import net.voxabyssus.paleofauna.entity.ModEntities;
 import net.voxabyssus.paleofauna.entity.custom.IchthyosaurusCommunisEntity;
+import net.voxabyssus.paleofauna.entity.custom.TylosaurusProrigerEntity;
 
 @Mod.EventBusSubscriber(modid = Paleofauna.MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD)
 public class ModEventBusEvents {
@@ -15,6 +16,11 @@ public class ModEventBusEvents {
         event.put(
                 ModEntities.ICHTHYOSAURUS_COMMUNIS.get(),
                 IchthyosaurusCommunisEntity.createAttributes().build()
+        );
+
+        event.put(
+                ModEntities.TYLOSAURUS_PRORIGER.get(),
+                TylosaurusProrigerEntity.createAttributes().build()
         );
     }
 }

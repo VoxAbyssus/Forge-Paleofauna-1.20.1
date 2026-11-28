@@ -21,83 +21,147 @@ public class ModItemModelProvider extends ItemModelProvider {
 
     @Override
     protected void registerModels() {
-        simpleItem(ModItems.DEINONYCHUS_SKULL);
-        simpleItem(ModItems.DEINONYCHUS_VERTEBRAE);
-        simpleItem(ModItems.DEINONYCHUS_RIBCAGE);
-        simpleItem(ModItems.DEINONYCHUS_ARM_BONE);
-        simpleItem(ModItems.DEINONYCHUS_LEG_BONE);
-        simpleItem(ModItems.DEINONYCHUS_DNA);
+        simpleItem(ModItems.DEINONYCHUS_ANTIRRHOPUS_SKULL_FOSSIL);
+        simpleItem(ModItems.DEINONYCHUS_ANTIRRHOPUS_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.DEINONYCHUS_ANTIRRHOPUS_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.DEINONYCHUS_ANTIRRHOPUS_ARM_FOSSIL);
+        simpleItem(ModItems.DEINONYCHUS_ANTIRRHOPUS_LEG_FOSSIL);
+        simpleItem(ModItems.DEINONYCHUS_ANTIRRHOPUS_DNA);
 
-        simpleItem(ModItems.GUANLONG_SKULL);
-        simpleItem(ModItems.GUANLONG_VERTEBRAE);
-        simpleItem(ModItems.GUANLONG_RIBCAGE);
-        simpleItem(ModItems.GUANLONG_ARM_BONE);
-        simpleItem(ModItems.GUANLONG_LEG_BONE);
-        simpleItem(ModItems.GUANLONG_DNA);
+        simpleItem(ModItems.GUANLONG_WUCAII_SKULL_FOSSIL);
+        simpleItem(ModItems.GUANLONG_WUCAII_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.GUANLONG_WUCAII_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.GUANLONG_WUCAII_ARM_FOSSIL);
+        simpleItem(ModItems.GUANLONG_WUCAII_LEG_FOSSIL);
+        simpleItem(ModItems.GUANLONG_WUCAII_DNA);
 
-        simpleItem(ModItems.HERRERASAURUS_SKULL);
-        simpleItem(ModItems.HERRERASAURUS_VERTEBRAE);
-        simpleItem(ModItems.HERRERASAURUS_RIBCAGE);
-        simpleItem(ModItems.HERRERASAURUS_ARM_BONE);
-        simpleItem(ModItems.HERRERASAURUS_LEG_BONE);
-        simpleItem(ModItems.HERRERASAURUS_DNA);
+        simpleItem(ModItems.HERRERASAURUS_ISCHIGUALASTENSIS_SKULL_FOSSIL);
+        simpleItem(ModItems.HERRERASAURUS_ISCHIGUALASTENSIS_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.HERRERASAURUS_ISCHIGUALASTENSIS_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.HERRERASAURUS_ISCHIGUALASTENSIS_ARM_FOSSIL);
+        simpleItem(ModItems.HERRERASAURUS_ISCHIGUALASTENSIS_LEG_FOSSIL);
+        simpleItem(ModItems.HERRERASAURUS_ISCHIGUALASTENSIS_DNA);
 
-        simpleItem(ModItems.SUCHOMIMUS_SKULL);
-        simpleItem(ModItems.SUCHOMIMUS_VERTEBRAE);
-        simpleItem(ModItems.SUCHOMIMUS_RIBCAGE);
-        simpleItem(ModItems.SUCHOMIMUS_ARM_BONE);
-        simpleItem(ModItems.SUCHOMIMUS_LEG_BONE);
-        simpleItem(ModItems.SUCHOMIMUS_DNA);
+        simpleItem(ModItems.NANOTYRANNUS_LANCENSIS_SKULL_FOSSIL);
+        simpleItem(ModItems.NANOTYRANNUS_LANCENSIS_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.NANOTYRANNUS_LANCENSIS_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.NANOTYRANNUS_LANCENSIS_ARM_FOSSIL);
+        simpleItem(ModItems.NANOTYRANNUS_LANCENSIS_LEG_FOSSIL);
+        simpleItem(ModItems.NANOTYRANNUS_LANCENSIS_DNA);
 
-        simpleItem(ModItems.KENTROSAURUS_SKULL);
-        simpleItem(ModItems.KENTROSAURUS_VERTEBRAE);
-        simpleItem(ModItems.KENTROSAURUS_PLATE);
-        simpleItem(ModItems.KENTROSAURUS_RIBCAGE);
-        simpleItem(ModItems.KENTROSAURUS_ARM_BONE);
-        simpleItem(ModItems.KENTROSAURUS_LEG_BONE);
-        simpleItem(ModItems.KENTROSAURUS_THAGOMIZER);
-        simpleItem(ModItems.KENTROSAURUS_DNA);
+        simpleItem(ModItems.SUCHOMIMUS_TENERENSIS_SKULL_FOSSIL);
+        simpleItem(ModItems.SUCHOMIMUS_TENERENSIS_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.SUCHOMIMUS_TENERENSIS_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.SUCHOMIMUS_TENERENSIS_ARM_FOSSIL);
+        simpleItem(ModItems.SUCHOMIMUS_TENERENSIS_LEG_FOSSIL);
+        simpleItem(ModItems.SUCHOMIMUS_TENERENSIS_DNA);
 
-        simpleItem(ModItems.PACHYCEPHALOSAURUS_SKULL);
-        simpleItem(ModItems.PACHYCEPHALOSAURUS_VERTEBRAE);
-        simpleItem(ModItems.PACHYCEPHALOSAURUS_RIBCAGE);
-        simpleItem(ModItems.PACHYCEPHALOSAURUS_ARM_BONE);
-        simpleItem(ModItems.PACHYCEPHALOSAURUS_LEG_BONE);
-        simpleItem(ModItems.PACHYCEPHALOSAURUS_MEAT);
-        simpleItem(ModItems.PACHYCEPHALOSAURUS_COOKED_MEAT);
-        simpleItem(ModItems.PACHYCEPHALOSAURUS_DNA);
+        simpleItem(ModItems.TYRANNOTITAN_CHUBUTENSIS_SKULL_FOSSIL);
+        simpleItem(ModItems.TYRANNOTITAN_CHUBUTENSIS_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.TYRANNOTITAN_CHUBUTENSIS_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.TYRANNOTITAN_CHUBUTENSIS_ARM_FOSSIL);
+        simpleItem(ModItems.TYRANNOTITAN_CHUBUTENSIS_LEG_FOSSIL);
+        simpleItem(ModItems.TYRANNOTITAN_CHUBUTENSIS_DNA);
 
-        simpleItem(ModItems.STYRACOSAURUS_SKULL);
-        simpleItem(ModItems.STYRACOSAURUS_VERTEBRAE);
-        simpleItem(ModItems.STYRACOSAURUS_RIBCAGE);
-        simpleItem(ModItems.STYRACOSAURUS_ARM_BONE);
-        simpleItem(ModItems.STYRACOSAURUS_LEG_BONE);
-        simpleItem(ModItems.STYRACOSAURUS_DNA);
+        simpleItem(ModItems.APATOSAURUS_AJAX_SKULL_FOSSIL);
+        simpleItem(ModItems.APATOSAURUS_AJAX_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.APATOSAURUS_AJAX_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.APATOSAURUS_AJAX_ARM_FOSSIL);
+        simpleItem(ModItems.APATOSAURUS_AJAX_LEG_FOSSIL);
+        simpleItem(ModItems.APATOSAURUS_AJAX_DNA);
 
-        simpleItem(ModItems.THESCELOSAURUS_SKULL);
-        simpleItem(ModItems.THESCELOSAURUS_VERTEBRAE);
-        simpleItem(ModItems.THESCELOSAURUS_RIBCAGE);
-        simpleItem(ModItems.THESCELOSAURUS_ARM_BONE);
-        simpleItem(ModItems.THESCELOSAURUS_LEG_BONE);
-        simpleItem(ModItems.THESCELOSAURUS_DNA);
+        simpleItem(ModItems.KENTROSAURUS_AETHIOPICUS_SKULL_FOSSIL);
+        simpleItem(ModItems.KENTROSAURUS_AETHIOPICUS_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.KENTROSAURUS_AETHIOPICUS_PLATE_FOSSIL);
+        simpleItem(ModItems.KENTROSAURUS_AETHIOPICUS_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.KENTROSAURUS_AETHIOPICUS_ARM_FOSSIL);
+        simpleItem(ModItems.KENTROSAURUS_AETHIOPICUS_LEG_FOSSIL);
+        simpleItem(ModItems.KENTROSAURUS_AETHIOPICUS_THAGOMIZER_FOSSIL);
+        simpleItem(ModItems.KENTROSAURUS_AETHIOPICUS_DNA);
 
-        simpleItem(ModItems.DSUNGARIPTERUS_SKULL);
-        simpleItem(ModItems.DSUNGARIPTERUS_VERTEBRAE);
-        simpleItem(ModItems.DSUNGARIPTERUS_RIBCAGE);
-        simpleItem(ModItems.DSUNGARIPTERUS_WING_BONE);
-        simpleItem(ModItems.DSUNGARIPTERUS_LEG_BONE);
-        simpleItem(ModItems.DSUNGARIPTERUS_MEAT);
-        simpleItem(ModItems.DSUNGARIPTERUS_COOKED_MEAT);
-        simpleItem(ModItems.DSUNGARIPTERUS_DNA);
+        simpleItem(ModItems.PACHYCEPHALOSAURUS_WYOMINGENSIS_SKULL_FOSSIL);
+        simpleItem(ModItems.PACHYCEPHALOSAURUS_WYOMINGENSIS_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.PACHYCEPHALOSAURUS_WYOMINGENSIS_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.PACHYCEPHALOSAURUS_WYOMINGENSIS_ARM_FOSSIL);
+        simpleItem(ModItems.PACHYCEPHALOSAURUS_WYOMINGENSIS_LEG_FOSSIL);
+        simpleItem(ModItems.PACHYCEPHALOSAURUS_WYOMINGENSIS_MEAT);
+        simpleItem(ModItems.PACHYCEPHALOSAURUS_WYOMINGENSIS_COOKED_MEAT);
+        simpleItem(ModItems.PACHYCEPHALOSAURUS_WYOMINGENSIS_DNA);
 
-        simpleItem(ModItems.ICHTHYOSAURUS_SKULL);
-        simpleItem(ModItems.ICHTHYOSAURUS_VERTEBRAE);
-        simpleItem(ModItems.ICHTHYOSAURUS_RIBCAGE);
-        simpleItem(ModItems.ICHTHYOSAURUS_FIN_BONE);
-        simpleItem(ModItems.ICHTHYOSAURUS_MEAT);
-        simpleItem(ModItems.ICHTHYOSAURUS_COOKED_MEAT);
-        simpleItem(ModItems.ICHTHYOSAURUS_DNA);
-        simpleItem(ModItems.ICHTHYOSAURUS_SAC);
+        simpleItem(ModItems.PENTACERATOPS_STERNBERGII_SKULL_FOSSIL);
+        simpleItem(ModItems.PENTACERATOPS_STERNBERGII_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.PENTACERATOPS_STERNBERGII_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.PENTACERATOPS_STERNBERGII_ARM_FOSSIL);
+        simpleItem(ModItems.PENTACERATOPS_STERNBERGII_LEG_FOSSIL);
+        simpleItem(ModItems.PENTACERATOPS_STERNBERGII_DNA);
+
+        simpleItem(ModItems.STYRACOSAURUS_ALBERTENSIS_SKULL_FOSSIL);
+        simpleItem(ModItems.STYRACOSAURUS_ALBERTENSIS_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.STYRACOSAURUS_ALBERTENSIS_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.STYRACOSAURUS_ALBERTENSIS_ARM_FOSSIL);
+        simpleItem(ModItems.STYRACOSAURUS_ALBERTENSIS_LEG_FOSSIL);
+        simpleItem(ModItems.STYRACOSAURUS_ALBERTENSIS_DNA);
+
+        simpleItem(ModItems.THESCELOSAURUS_NEGLECTUS_SKULL_FOSSIL);
+        simpleItem(ModItems.THESCELOSAURUS_NEGLECTUS_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.THESCELOSAURUS_NEGLECTUS_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.THESCELOSAURUS_NEGLECTUS_ARM_FOSSIL);
+        simpleItem(ModItems.THESCELOSAURUS_NEGLECTUS_LEG_FOSSIL);
+        simpleItem(ModItems.THESCELOSAURUS_NEGLECTUS_DNA);
+
+        simpleItem(ModItems.CAIUAJARA_DOBRUSKII_SKULL_FOSSIL);
+        simpleItem(ModItems.CAIUAJARA_DOBRUSKII_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.CAIUAJARA_DOBRUSKII_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.CAIUAJARA_DOBRUSKII_WING_FOSSIL);
+        simpleItem(ModItems.CAIUAJARA_DOBRUSKII_LEG_FOSSIL);
+        simpleItem(ModItems.CAIUAJARA_DOBRUSKII_DNA);
+
+        simpleItem(ModItems.DIMORPHODON_MACRONYX_SKULL_FOSSIL);
+        simpleItem(ModItems.DIMORPHODON_MACRONYX_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.DIMORPHODON_MACRONYX_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.DIMORPHODON_MACRONYX_WING_FOSSIL);
+        simpleItem(ModItems.DIMORPHODON_MACRONYX_LEG_FOSSIL);
+        simpleItem(ModItems.DIMORPHODON_MACRONYX_DNA);
+
+        simpleItem(ModItems.DSUNGARIPTERUS_WEII_SKULL_FOSSIL);
+        simpleItem(ModItems.DSUNGARIPTERUS_WEII_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.DSUNGARIPTERUS_WEII_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.DSUNGARIPTERUS_WEII_WING_FOSSIL);
+        simpleItem(ModItems.DSUNGARIPTERUS_WEII_LEG_FOSSIL);
+        simpleItem(ModItems.DSUNGARIPTERUS_WEII_MEAT);
+        simpleItem(ModItems.DSUNGARIPTERUS_WEII_COOKED_MEAT);
+        simpleItem(ModItems.DSUNGARIPTERUS_WEII_DNA);
+
+        simpleItem(ModItems.TAPEJARA_WELLNHOFERI_SKULL_FOSSIL);
+        simpleItem(ModItems.TAPEJARA_WELLNHOFERI_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.TAPEJARA_WELLNHOFERI_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.TAPEJARA_WELLNHOFERI_WING_FOSSIL);
+        simpleItem(ModItems.TAPEJARA_WELLNHOFERI_LEG_FOSSIL);
+        simpleItem(ModItems.TAPEJARA_WELLNHOFERI_DNA);
+
+        simpleItem(ModItems.ICHTHYODECTES_CTENODON_SKULL_FOSSIL);
+        simpleItem(ModItems.ICHTHYODECTES_CTENODON_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.ICHTHYODECTES_CTENODON_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.ICHTHYODECTES_CTENODON_FIN_FOSSIL);
+        simpleItem(ModItems.ICHTHYODECTES_CTENODON_DNA);
+
+        simpleItem(ModItems.ICHTHYOSAURUS_COMMUNIS_SKULL_FOSSIL);
+        simpleItem(ModItems.ICHTHYOSAURUS_COMMUNIS_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.ICHTHYOSAURUS_COMMUNIS_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.ICHTHYOSAURUS_COMMUNIS_FIN_FOSSIL);
+        simpleItem(ModItems.ICHTHYOSAURUS_COMMUNIS_MEAT);
+        simpleItem(ModItems.ICHTHYOSAURUS_COMMUNIS_COOKED_MEAT);
+        simpleItem(ModItems.ICHTHYOSAURUS_COMMUNIS_DNA);
+        simpleItem(ModItems.ICHTHYOSAURUS_COMMUNIS_SAC);
+
+        simpleItem(ModItems.KNIGHTIA_EOCAENA_STONE_FOSSIL);
+        simpleItem(ModItems.KNIGHTIA_EOCAENA_DNA);
+
+        simpleItem(ModItems.TYLOSAURUS_PRORIGER_SKULL_FOSSIL);
+        simpleItem(ModItems.TYLOSAURUS_PRORIGER_VERTEBRAE_FOSSIL);
+        simpleItem(ModItems.TYLOSAURUS_PRORIGER_RIBCAGE_FOSSIL);
+        simpleItem(ModItems.TYLOSAURUS_PRORIGER_FIN_FOSSIL);
+        simpleItem(ModItems.TYLOSAURUS_PRORIGER_DNA);
 
         simpleItem(ModItems.LIMESTONE_ANIMAL_FOSSIL);
         simpleItem(ModItems.LIMESTONE_PLANT_FOSSIL);

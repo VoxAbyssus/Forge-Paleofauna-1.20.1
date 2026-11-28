@@ -13,151 +13,269 @@ public class    ModItems {
     public static final DeferredRegister<Item> ITEMS =
             DeferredRegister.create(ForgeRegistries.ITEMS, Paleofauna.MOD_ID);
 
-    public static final RegistryObject<Item> DEINONYCHUS_SKULL = ITEMS.register("deinonychus_skull",
+    public static final RegistryObject<Item> DEINONYCHUS_ANTIRRHOPUS_SKULL_FOSSIL = ITEMS.register("deinonychus_antirrhopus_skull_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> DEINONYCHUS_VERTEBRAE = ITEMS.register("deinonychus_vertebrae",
+    public static final RegistryObject<Item> DEINONYCHUS_ANTIRRHOPUS_VERTEBRAE_FOSSIL = ITEMS.register("deinonychus_antirrhopus_vertebrae_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> DEINONYCHUS_RIBCAGE = ITEMS.register("deinonychus_ribcage",
+    public static final RegistryObject<Item> DEINONYCHUS_ANTIRRHOPUS_RIBCAGE_FOSSIL = ITEMS.register("deinonychus_antirrhopus_ribcage_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> DEINONYCHUS_ARM_BONE = ITEMS.register("deinonychus_arm_bone",
+    public static final RegistryObject<Item> DEINONYCHUS_ANTIRRHOPUS_ARM_FOSSIL = ITEMS.register("deinonychus_antirrhopus_arm_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> DEINONYCHUS_LEG_BONE = ITEMS.register("deinonychus_leg_bone",
+    public static final RegistryObject<Item> DEINONYCHUS_ANTIRRHOPUS_LEG_FOSSIL = ITEMS.register("deinonychus_antirrhopus_leg_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> DEINONYCHUS_DNA = ITEMS.register("deinonychus_dna",
-            () -> new Item(new Item.Properties()));
-
-    public static final RegistryObject<Item> GUANLONG_SKULL = ITEMS.register("guanlong_skull",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> GUANLONG_VERTEBRAE = ITEMS.register("guanlong_vertebrae",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> GUANLONG_RIBCAGE = ITEMS.register("guanlong_ribcage",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> GUANLONG_ARM_BONE = ITEMS.register("guanlong_arm_bone",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> GUANLONG_LEG_BONE = ITEMS.register("guanlong_leg_bone",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> GUANLONG_DNA = ITEMS.register("guanlong_dna",
+    public static final RegistryObject<Item> DEINONYCHUS_ANTIRRHOPUS_DNA = ITEMS.register("deinonychus_antirrhopus_dna",
             () -> new Item(new Item.Properties()));
 
-    public static final RegistryObject<Item> HERRERASAURUS_SKULL = ITEMS.register("herrerasaurus_skull",
+    public static final RegistryObject<Item> GUANLONG_WUCAII_SKULL_FOSSIL = ITEMS.register("guanlong_wucaii_skull_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> HERRERASAURUS_VERTEBRAE = ITEMS.register("herrerasaurus_vertebrae",
+    public static final RegistryObject<Item> GUANLONG_WUCAII_VERTEBRAE_FOSSIL = ITEMS.register("guanlong_wucaii_vertebrae_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> HERRERASAURUS_RIBCAGE = ITEMS.register("herrerasaurus_ribcage",
+    public static final RegistryObject<Item> GUANLONG_WUCAII_RIBCAGE_FOSSIL = ITEMS.register("guanlong_wucaii_ribcage_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> HERRERASAURUS_ARM_BONE = ITEMS.register("herrerasaurus_arm_bone",
+    public static final RegistryObject<Item> GUANLONG_WUCAII_ARM_FOSSIL = ITEMS.register("guanlong_wucaii_arm_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> HERRERASAURUS_LEG_BONE = ITEMS.register("herrerasaurus_leg_bone",
+    public static final RegistryObject<Item> GUANLONG_WUCAII_LEG_FOSSIL = ITEMS.register("guanlong_wucaii_leg_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> HERRERASAURUS_DNA = ITEMS.register("herrerasaurus_dna",
-            () -> new Item(new Item.Properties()));
-
-    public static final RegistryObject<Item> SUCHOMIMUS_SKULL = ITEMS.register("suchomimus_skull",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> SUCHOMIMUS_VERTEBRAE = ITEMS.register("suchomimus_vertebrae",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> SUCHOMIMUS_RIBCAGE = ITEMS.register("suchomimus_ribcage",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> SUCHOMIMUS_ARM_BONE = ITEMS.register("suchomimus_arm_bone",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> SUCHOMIMUS_LEG_BONE = ITEMS.register("suchomimus_leg_bone",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> SUCHOMIMUS_DNA = ITEMS.register("suchomimus_dna",
+    public static final RegistryObject<Item> GUANLONG_WUCAII_DNA = ITEMS.register("guanlong_wucaii_dna",
             () -> new Item(new Item.Properties()));
 
-    public static final RegistryObject<Item> KENTROSAURUS_SKULL = ITEMS.register("kentrosaurus_skull",
+    public static final RegistryObject<Item> HERRERASAURUS_ISCHIGUALASTENSIS_SKULL_FOSSIL = ITEMS.register("herrerasaurus_ischigualastensis_skull_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> KENTROSAURUS_VERTEBRAE = ITEMS.register("kentrosaurus_vertebrae",
+    public static final RegistryObject<Item> HERRERASAURUS_ISCHIGUALASTENSIS_VERTEBRAE_FOSSIL = ITEMS.register("herrerasaurus_ischigualastensis_vertebrae_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> KENTROSAURUS_PLATE = ITEMS.register("kentrosaurus_plate",
+    public static final RegistryObject<Item> HERRERASAURUS_ISCHIGUALASTENSIS_RIBCAGE_FOSSIL = ITEMS.register("herrerasaurus_ischigualastensis_ribcage_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> KENTROSAURUS_RIBCAGE = ITEMS.register("kentrosaurus_ribcage",
+    public static final RegistryObject<Item> HERRERASAURUS_ISCHIGUALASTENSIS_ARM_FOSSIL = ITEMS.register("herrerasaurus_ischigualastensis_arm_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> KENTROSAURUS_ARM_BONE = ITEMS.register("kentrosaurus_arm_bone",
+    public static final RegistryObject<Item> HERRERASAURUS_ISCHIGUALASTENSIS_LEG_FOSSIL = ITEMS.register("herrerasaurus_ischigualastensis_leg_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> KENTROSAURUS_LEG_BONE = ITEMS.register("kentrosaurus_leg_bone",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> KENTROSAURUS_THAGOMIZER = ITEMS.register("kentrosaurus_thagomizer",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> KENTROSAURUS_DNA = ITEMS.register("kentrosaurus_dna",
+    public static final RegistryObject<Item> HERRERASAURUS_ISCHIGUALASTENSIS_DNA = ITEMS.register("herrerasaurus_ischigualastensis_dna",
             () -> new Item(new Item.Properties()));
 
-    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_DNA = ITEMS.register("pachycephalosaurus_dna",
+    public static final RegistryObject<Item> NANOTYRANNUS_LANCENSIS_SKULL_FOSSIL = ITEMS.register("nanotyrannus_lancensis_skull_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_MEAT = ITEMS.register("pachycephalosaurus_meat",
-            () -> new Item(new Item.Properties().food(ModFoods.PACHYCEPHALOSAURUS_MEAT)));
-    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_COOKED_MEAT = ITEMS.register("pachycephalosaurus_cooked_meat",
-            () -> new Item(new Item.Properties().food(ModFoods.PACHYCEPHALOSAURUS_COOKED_MEAT)));
-    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_SKULL = ITEMS.register("pachycephalosaurus_skull",
+    public static final RegistryObject<Item> NANOTYRANNUS_LANCENSIS_VERTEBRAE_FOSSIL = ITEMS.register("nanotyrannus_lancensis_vertebrae_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_VERTEBRAE = ITEMS.register("pachycephalosaurus_vertebrae",
+    public static final RegistryObject<Item> NANOTYRANNUS_LANCENSIS_RIBCAGE_FOSSIL = ITEMS.register("nanotyrannus_lancensis_ribcage_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_RIBCAGE = ITEMS.register("pachycephalosaurus_ribcage",
+    public static final RegistryObject<Item> NANOTYRANNUS_LANCENSIS_ARM_FOSSIL = ITEMS.register("nanotyrannus_lancensis_arm_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_ARM_BONE = ITEMS.register("pachycephalosaurus_arm_bone",
+    public static final RegistryObject<Item> NANOTYRANNUS_LANCENSIS_LEG_FOSSIL = ITEMS.register("nanotyrannus_lancensis_leg_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_LEG_BONE = ITEMS.register("pachycephalosaurus_leg_bone",
+    public static final RegistryObject<Item> NANOTYRANNUS_LANCENSIS_DNA = ITEMS.register("nanotyrannus_lancensis_dna",
             () -> new Item(new Item.Properties()));
 
-    public static final RegistryObject<Item> STYRACOSAURUS_SKULL = ITEMS.register("styracosaurus_skull",
+    public static final RegistryObject<Item> SUCHOMIMUS_TENERENSIS_SKULL_FOSSIL = ITEMS.register("suchomimus_tenerensis_skull_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> STYRACOSAURUS_VERTEBRAE = ITEMS.register("styracosaurus_vertebrae",
+    public static final RegistryObject<Item> SUCHOMIMUS_TENERENSIS_VERTEBRAE_FOSSIL = ITEMS.register("suchomimus_tenerensis_vertebrae_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> STYRACOSAURUS_RIBCAGE = ITEMS.register("styracosaurus_ribcage",
+    public static final RegistryObject<Item> SUCHOMIMUS_TENERENSIS_RIBCAGE_FOSSIL = ITEMS.register("suchomimus_tenerensis_ribcage_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> STYRACOSAURUS_ARM_BONE = ITEMS.register("styracosaurus_arm_bone",
+    public static final RegistryObject<Item> SUCHOMIMUS_TENERENSIS_ARM_FOSSIL = ITEMS.register("suchomimus_tenerensis_arm_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> STYRACOSAURUS_LEG_BONE = ITEMS.register("styracosaurus_leg_bone",
+    public static final RegistryObject<Item> SUCHOMIMUS_TENERENSIS_LEG_FOSSIL = ITEMS.register("suchomimus_tenerensis_leg_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> STYRACOSAURUS_DNA = ITEMS.register("styracosaurus_dna",
-            () -> new Item(new Item.Properties()));
-
-    public static final RegistryObject<Item> THESCELOSAURUS_SKULL = ITEMS.register("thescelosaurus_skull",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> THESCELOSAURUS_VERTEBRAE = ITEMS.register("thescelosaurus_vertebrae",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> THESCELOSAURUS_RIBCAGE = ITEMS.register("thescelosaurus_ribcage",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> THESCELOSAURUS_ARM_BONE = ITEMS.register("thescelosaurus_arm_bone",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> THESCELOSAURUS_LEG_BONE = ITEMS.register("thescelosaurus_leg_bone",
-            () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> THESCELOSAURUS_DNA = ITEMS.register("thescelosaurus_dna",
+    public static final RegistryObject<Item> SUCHOMIMUS_TENERENSIS_DNA = ITEMS.register("suchomimus_tenerensis_dna",
             () -> new Item(new Item.Properties()));
 
-    public static final RegistryObject<Item> DSUNGARIPTERUS_DNA = ITEMS.register("dsungaripterus_dna",
+    public static final RegistryObject<Item> TYRANNOTITAN_CHUBUTENSIS_SKULL_FOSSIL = ITEMS.register("tyrannotitan_chubutensis_skull_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> DSUNGARIPTERUS_MEAT = ITEMS.register("dsungaripterus_meat",
-            () -> new Item(new Item.Properties().food(ModFoods.DSUNGARIPTERUS_MEAT)));
-    public static final RegistryObject<Item> DSUNGARIPTERUS_COOKED_MEAT = ITEMS.register("dsungaripterus_cooked_meat",
-            () -> new Item(new Item.Properties().food(ModFoods.DSUNGARIPTERUS_COOKED_MEAT)));
-    public static final RegistryObject<Item> DSUNGARIPTERUS_SKULL = ITEMS.register("dsungaripterus_skull",
+    public static final RegistryObject<Item> TYRANNOTITAN_CHUBUTENSIS_VERTEBRAE_FOSSIL = ITEMS.register("tyrannotitan_chubutensis_vertebrae_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> DSUNGARIPTERUS_VERTEBRAE = ITEMS.register("dsungaripterus_vertebrae",
+    public static final RegistryObject<Item> TYRANNOTITAN_CHUBUTENSIS_RIBCAGE_FOSSIL = ITEMS.register("tyrannotitan_chubutensis_ribcage_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> DSUNGARIPTERUS_RIBCAGE = ITEMS.register("dsungaripterus_ribcage",
+    public static final RegistryObject<Item> TYRANNOTITAN_CHUBUTENSIS_ARM_FOSSIL = ITEMS.register("tyrannotitan_chubutensis_arm_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> DSUNGARIPTERUS_WING_BONE = ITEMS.register("dsungaripterus_wing_bone",
+    public static final RegistryObject<Item> TYRANNOTITAN_CHUBUTENSIS_LEG_FOSSIL = ITEMS.register("tyrannotitan_chubutensis_leg_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> DSUNGARIPTERUS_LEG_BONE = ITEMS.register("dsungaripterus_leg_bone",
+    public static final RegistryObject<Item> TYRANNOTITAN_CHUBUTENSIS_DNA = ITEMS.register("tyrannotitan_chubutensis_dna",
             () -> new Item(new Item.Properties()));
 
-    public static final RegistryObject<Item> ICHTHYOSAURUS_SAC = ITEMS.register("ichthyosaurus_sac",
+    public static final RegistryObject<Item> APATOSAURUS_AJAX_SKULL_FOSSIL = ITEMS.register("apatosaurus_ajax_skull_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> APATOSAURUS_AJAX_VERTEBRAE_FOSSIL = ITEMS.register("apatosaurus_ajax_vertebrae_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> APATOSAURUS_AJAX_RIBCAGE_FOSSIL = ITEMS.register("apatosaurus_ajax_ribcage_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> APATOSAURUS_AJAX_ARM_FOSSIL = ITEMS.register("apatosaurus_ajax_arm_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> APATOSAURUS_AJAX_LEG_FOSSIL = ITEMS.register("apatosaurus_ajax_leg_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> APATOSAURUS_AJAX_DNA = ITEMS.register("apatosaurus_ajax_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> KENTROSAURUS_AETHIOPICUS_SKULL_FOSSIL = ITEMS.register("kentrosaurus_aethiopicus_skull_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> KENTROSAURUS_AETHIOPICUS_VERTEBRAE_FOSSIL = ITEMS.register("kentrosaurus_aethiopicus_vertebrae_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> KENTROSAURUS_AETHIOPICUS_PLATE_FOSSIL = ITEMS.register("kentrosaurus_aethiopicus_plate_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> KENTROSAURUS_AETHIOPICUS_RIBCAGE_FOSSIL = ITEMS.register("kentrosaurus_aethiopicus_ribcage_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> KENTROSAURUS_AETHIOPICUS_ARM_FOSSIL = ITEMS.register("kentrosaurus_aethiopicus_arm_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> KENTROSAURUS_AETHIOPICUS_LEG_FOSSIL = ITEMS.register("kentrosaurus_aethiopicus_leg_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> KENTROSAURUS_AETHIOPICUS_THAGOMIZER_FOSSIL = ITEMS.register("kentrosaurus_aethiopicus_thagomizer_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> KENTROSAURUS_AETHIOPICUS_DNA = ITEMS.register("kentrosaurus_aethiopicus_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_WYOMINGENSIS_MEAT = ITEMS.register("pachycephalosaurus_wyomingensis_meat",
+            () -> new Item(new Item.Properties().food(ModFoods.PACHYCEPHALOSAURUS_WYOMINGENSIS_MEAT)));
+    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_WYOMINGENSIS_COOKED_MEAT = ITEMS.register("pachycephalosaurus_wyomingensis_cooked_meat",
+            () -> new Item(new Item.Properties().food(ModFoods.PACHYCEPHALOSAURUS_WYOMINGENSIS_COOKED_MEAT)));
+    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_WYOMINGENSIS_SKULL_FOSSIL = ITEMS.register("pachycephalosaurus_wyomingensis_skull_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_WYOMINGENSIS_VERTEBRAE_FOSSIL = ITEMS.register("pachycephalosaurus_wyomingensis_vertebrae_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_WYOMINGENSIS_RIBCAGE_FOSSIL = ITEMS.register("pachycephalosaurus_wyomingensis_ribcage_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_WYOMINGENSIS_ARM_FOSSIL = ITEMS.register("pachycephalosaurus_wyomingensis_arm_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_WYOMINGENSIS_LEG_FOSSIL = ITEMS.register("pachycephalosaurus_wyomingensis_leg_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PACHYCEPHALOSAURUS_WYOMINGENSIS_DNA = ITEMS.register("pachycephalosaurus_wyomingensis_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> PENTACERATOPS_STERNBERGII_SKULL_FOSSIL = ITEMS.register("pentaceratops_sternbergii_skull_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PENTACERATOPS_STERNBERGII_VERTEBRAE_FOSSIL = ITEMS.register("pentaceratops_sternbergii_vertebrae_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PENTACERATOPS_STERNBERGII_RIBCAGE_FOSSIL = ITEMS.register("pentaceratops_sternbergii_ribcage_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PENTACERATOPS_STERNBERGII_ARM_FOSSIL = ITEMS.register("pentaceratops_sternbergii_arm_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PENTACERATOPS_STERNBERGII_LEG_FOSSIL = ITEMS.register("pentaceratops_sternbergii_leg_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PENTACERATOPS_STERNBERGII_DNA = ITEMS.register("pentaceratops_sternbergii_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> STYRACOSAURUS_ALBERTENSIS_SKULL_FOSSIL = ITEMS.register("styracosaurus_albertensis_skull_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> STYRACOSAURUS_ALBERTENSIS_VERTEBRAE_FOSSIL = ITEMS.register("styracosaurus_albertensis_vertebrae_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> STYRACOSAURUS_ALBERTENSIS_RIBCAGE_FOSSIL = ITEMS.register("styracosaurus_albertensis_ribcage_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> STYRACOSAURUS_ALBERTENSIS_ARM_FOSSIL = ITEMS.register("styracosaurus_albertensis_arm_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> STYRACOSAURUS_ALBERTENSIS_LEG_FOSSIL = ITEMS.register("styracosaurus_albertensis_leg_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> STYRACOSAURUS_ALBERTENSIS_DNA = ITEMS.register("styracosaurus_albertensis_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> THESCELOSAURUS_NEGLECTUS_SKULL_FOSSIL = ITEMS.register("thescelosaurus_neglectus_skull_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> THESCELOSAURUS_NEGLECTUS_VERTEBRAE_FOSSIL = ITEMS.register("thescelosaurus_neglectus_vertebrae_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> THESCELOSAURUS_NEGLECTUS_RIBCAGE_FOSSIL = ITEMS.register("thescelosaurus_neglectus_ribcage_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> THESCELOSAURUS_NEGLECTUS_ARM_FOSSIL = ITEMS.register("thescelosaurus_neglectus_arm_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> THESCELOSAURUS_NEGLECTUS_LEG_FOSSIL = ITEMS.register("thescelosaurus_neglectus_leg_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> THESCELOSAURUS_NEGLECTUS_DNA = ITEMS.register("thescelosaurus_neglectus_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> CAIUAJARA_DOBRUSKII_SKULL_FOSSIL = ITEMS.register("caiuajara_dobruskii_skull_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> CAIUAJARA_DOBRUSKII_VERTEBRAE_FOSSIL = ITEMS.register("caiuajara_dobruskii_vertebrae_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> CAIUAJARA_DOBRUSKII_RIBCAGE_FOSSIL = ITEMS.register("caiuajara_dobruskii_ribcage_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> CAIUAJARA_DOBRUSKII_WING_FOSSIL = ITEMS.register("caiuajara_dobruskii_wing_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> CAIUAJARA_DOBRUSKII_LEG_FOSSIL = ITEMS.register("caiuajara_dobruskii_leg_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> CAIUAJARA_DOBRUSKII_DNA = ITEMS.register("caiuajara_dobruskii_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> DIMORPHODON_MACRONYX_SKULL_FOSSIL = ITEMS.register("dimorphodon_macronyx_skull_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DIMORPHODON_MACRONYX_VERTEBRAE_FOSSIL = ITEMS.register("dimorphodon_macronyx_vertebrae_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DIMORPHODON_MACRONYX_RIBCAGE_FOSSIL = ITEMS.register("dimorphodon_macronyx_ribcage_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DIMORPHODON_MACRONYX_WING_FOSSIL = ITEMS.register("dimorphodon_macronyx_wing_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DIMORPHODON_MACRONYX_LEG_FOSSIL = ITEMS.register("dimorphodon_macronyx_leg_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DIMORPHODON_MACRONYX_DNA = ITEMS.register("dimorphodon_macronyx_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> DSUNGARIPTERUS_WEII_MEAT = ITEMS.register("dsungaripterus_weii_meat",
+            () -> new Item(new Item.Properties().food(ModFoods.DSUNGARIPTERUS_WEII_MEAT)));
+    public static final RegistryObject<Item> DSUNGARIPTERUS_WEII_COOKED_MEAT = ITEMS.register("dsungaripterus_weii_cooked_meat",
+            () -> new Item(new Item.Properties().food(ModFoods.DSUNGARIPTERUS_WEII_COOKED_MEAT)));
+    public static final RegistryObject<Item> DSUNGARIPTERUS_WEII_SKULL_FOSSIL = ITEMS.register("dsungaripterus_weii_skull_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DSUNGARIPTERUS_WEII_VERTEBRAE_FOSSIL = ITEMS.register("dsungaripterus_weii_vertebrae_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DSUNGARIPTERUS_WEII_RIBCAGE_FOSSIL = ITEMS.register("dsungaripterus_weii_ribcage_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DSUNGARIPTERUS_WEII_WING_FOSSIL = ITEMS.register("dsungaripterus_weii_wing_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DSUNGARIPTERUS_WEII_LEG_FOSSIL = ITEMS.register("dsungaripterus_weii_leg_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DSUNGARIPTERUS_WEII_DNA = ITEMS.register("dsungaripterus_weii_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> TAPEJARA_WELLNHOFERI_SKULL_FOSSIL = ITEMS.register("tapejara_wellnhoferi_skull_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> TAPEJARA_WELLNHOFERI_VERTEBRAE_FOSSIL = ITEMS.register("tapejara_wellnhoferi_vertebrae_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> TAPEJARA_WELLNHOFERI_RIBCAGE_FOSSIL = ITEMS.register("tapejara_wellnhoferi_ribcage_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> TAPEJARA_WELLNHOFERI_WING_FOSSIL = ITEMS.register("tapejara_wellnhoferi_wing_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> TAPEJARA_WELLNHOFERI_LEG_FOSSIL = ITEMS.register("tapejara_wellnhoferi_leg_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> TAPEJARA_WELLNHOFERI_DNA = ITEMS.register("tapejara_wellnhoferi_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> ICHTHYODECTES_CTENODON_SKULL_FOSSIL = ITEMS.register("ichthyodectes_ctenodon_skull_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> ICHTHYODECTES_CTENODON_VERTEBRAE_FOSSIL = ITEMS.register("ichthyodectes_ctenodon_vertebrae_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> ICHTHYODECTES_CTENODON_RIBCAGE_FOSSIL = ITEMS.register("ichthyodectes_ctenodon_ribcage_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> ICHTHYODECTES_CTENODON_FIN_FOSSIL = ITEMS.register("ichthyodectes_ctenodon_fin_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> ICHTHYODECTES_CTENODON_DNA = ITEMS.register("ichthyodectes_ctenodon_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> ICHTHYOSAURUS_COMMUNIS_SAC = ITEMS.register("ichthyosaurus_communis_sac",
            () -> new AquaticSacItem(new Item.Properties(),
                    () -> ModEntities.ICHTHYOSAURUS_COMMUNIS.get()));
-    public static final RegistryObject<Item> ICHTHYOSAURUS_DNA = ITEMS.register("ichthyosaurus_dna",
+    public static final RegistryObject<Item> ICHTHYOSAURUS_COMMUNIS_MEAT = ITEMS.register("ichthyosaurus_communis_meat",
+            () -> new Item(new Item.Properties().food(ModFoods.ICHTHYOSAURUS_COMMUNIS_MEAT)));
+    public static final RegistryObject<Item> ICHTHYOSAURUS_COMMUNIS_COOKED_MEAT = ITEMS.register("ichthyosaurus_communis_cooked_meat",
+            () -> new Item(new Item.Properties().food(ModFoods.ICHTHYOSAURUS_COMMUNIS_COOKED_MEAT)));
+    public static final RegistryObject<Item> ICHTHYOSAURUS_COMMUNIS_SKULL_FOSSIL = ITEMS.register("ichthyosaurus_communis_skull_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> ICHTHYOSAURUS_MEAT = ITEMS.register("ichthyosaurus_meat",
-            () -> new Item(new Item.Properties().food(ModFoods.ICHTHYOSAURUS_MEAT)));
-    public static final RegistryObject<Item> ICHTHYOSAURUS_COOKED_MEAT = ITEMS.register("ichthyosaurus_cooked_meat",
-            () -> new Item(new Item.Properties().food(ModFoods.ICHTHYOSAURUS_COOKED_MEAT)));
-    public static final RegistryObject<Item> ICHTHYOSAURUS_SKULL = ITEMS.register("ichthyosaurus_skull",
+    public static final RegistryObject<Item> ICHTHYOSAURUS_COMMUNIS_VERTEBRAE_FOSSIL = ITEMS.register("ichthyosaurus_communis_vertebrae_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> ICHTHYOSAURUS_VERTEBRAE = ITEMS.register("ichthyosaurus_vertebrae",
+    public static final RegistryObject<Item> ICHTHYOSAURUS_COMMUNIS_RIBCAGE_FOSSIL = ITEMS.register("ichthyosaurus_communis_ribcage_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> ICHTHYOSAURUS_RIBCAGE = ITEMS.register("ichthyosaurus_ribcage",
+    public static final RegistryObject<Item> ICHTHYOSAURUS_COMMUNIS_FIN_FOSSIL = ITEMS.register("ichthyosaurus_communis_fin_fossil",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> ICHTHYOSAURUS_FIN_BONE = ITEMS.register("ichthyosaurus_fin_bone",
+    public static final RegistryObject<Item> ICHTHYOSAURUS_COMMUNIS_DNA = ITEMS.register("ichthyosaurus_communis_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> KNIGHTIA_EOCAENA_STONE_FOSSIL = ITEMS.register("knightia_eocaena_stone_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> KNIGHTIA_EOCAENA_DNA = ITEMS.register("knightia_eocaena_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> TYLOSAURUS_PRORIGER_SKULL_FOSSIL = ITEMS.register("tylosaurus_proriger_skull_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> TYLOSAURUS_PRORIGER_VERTEBRAE_FOSSIL = ITEMS.register("tylosaurus_proriger_vertebrae_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> TYLOSAURUS_PRORIGER_RIBCAGE_FOSSIL = ITEMS.register("tylosaurus_proriger_ribcage_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> TYLOSAURUS_PRORIGER_FIN_FOSSIL = ITEMS.register("tylosaurus_proriger_fin_fossil",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> TYLOSAURUS_PRORIGER_DNA = ITEMS.register("tylosaurus_proriger_dna",
             () -> new Item(new Item.Properties()));
 
     public static final RegistryObject<Item> LIMESTONE_ANIMAL_FOSSIL = ITEMS.register("limestone_animal_fossil",
