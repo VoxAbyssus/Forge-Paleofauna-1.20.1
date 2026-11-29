@@ -7,12 +7,22 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.voxabyssus.paleofauna.Paleofauna;
+import net.voxabyssus.paleofauna.entity.custom.DeinonychusAntirrhopusEntity;
+import net.voxabyssus.paleofauna.entity.custom.HerrerasaurusIschigualastensisEntity;
 import net.voxabyssus.paleofauna.entity.custom.IchthyosaurusCommunisEntity;
 import net.voxabyssus.paleofauna.entity.custom.TylosaurusProrigerEntity;
 
 public class ModEntities {
     public static final DeferredRegister<EntityType<?>> ENTITY_TYPES =
             DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, Paleofauna.MOD_ID);
+
+    public static final RegistryObject<EntityType<DeinonychusAntirrhopusEntity>> DEINONYCHUS_ANTIRRHOPUS =
+            ENTITY_TYPES.register("deinonychus_antirrhopus", () -> EntityType.Builder.of(DeinonychusAntirrhopusEntity::new, MobCategory.CREATURE)
+                    .sized(2f, 1f).build("deinonychus_antirrhopus"));
+
+    public static final RegistryObject<EntityType<HerrerasaurusIschigualastensisEntity>> HERRERASAURUS_ISCHIGUALASTENSIS =
+            ENTITY_TYPES.register("herrerasaurus_ischigualastensis", () -> EntityType.Builder.of(HerrerasaurusIschigualastensisEntity::new, MobCategory.CREATURE)
+                    .sized(2f, 1f).build("herrerasaurus_ischigualastensis"));
 
     public static final RegistryObject<EntityType<IchthyosaurusCommunisEntity>> ICHTHYOSAURUS_COMMUNIS =
             ENTITY_TYPES.register("ichthyosaurus_communis", () -> EntityType.Builder.of(IchthyosaurusCommunisEntity::new, MobCategory.WATER_CREATURE)

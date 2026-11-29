@@ -204,6 +204,11 @@ public class ModCreativeModTabs {
 
                         pOutput.accept(ModItems.ICHTHYOSAURUS_COMMUNIS_SAC.get());
 
+                        pOutput.accept(ModItems.DEINONYCHUS_ANTIRRHOPUS_SPAWN_EGG.get());
+                        pOutput.accept(ModItems.HERRERASAURUS_ISCHIGUALASTENSIS_SPAWN_EGG.get());
+                        pOutput.accept(ModItems.ICHTHYOSAURUS_COMMUNIS_SPAWN_EGG.get());
+                        pOutput.accept(ModItems.TYLOSAURUS_PRORIGER_SPAWN_EGG.get());
+
                         pOutput.accept(ModBlocks.LIMESTONE.get());
                         pOutput.accept(ModBlocks.LIMESTONE_STAIRS.get());
                         pOutput.accept(ModBlocks.LIMESTONE_SLAB.get());

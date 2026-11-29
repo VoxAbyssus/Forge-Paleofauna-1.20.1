@@ -27,6 +27,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.DEINONYCHUS_ANTIRRHOPUS_ARM_FOSSIL);
         simpleItem(ModItems.DEINONYCHUS_ANTIRRHOPUS_LEG_FOSSIL);
         simpleItem(ModItems.DEINONYCHUS_ANTIRRHOPUS_DNA);
+        withExistingParent(ModItems.DEINONYCHUS_ANTIRRHOPUS_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
 
         simpleItem(ModItems.GUANLONG_WUCAII_SKULL_FOSSIL);
         simpleItem(ModItems.GUANLONG_WUCAII_VERTEBRAE_FOSSIL);
@@ -41,6 +42,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.HERRERASAURUS_ISCHIGUALASTENSIS_ARM_FOSSIL);
         simpleItem(ModItems.HERRERASAURUS_ISCHIGUALASTENSIS_LEG_FOSSIL);
         simpleItem(ModItems.HERRERASAURUS_ISCHIGUALASTENSIS_DNA);
+        withExistingParent(ModItems.HERRERASAURUS_ISCHIGUALASTENSIS_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
 
         simpleItem(ModItems.NANOTYRANNUS_LANCENSIS_SKULL_FOSSIL);
         simpleItem(ModItems.NANOTYRANNUS_LANCENSIS_VERTEBRAE_FOSSIL);
@@ -153,6 +155,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.ICHTHYOSAURUS_COMMUNIS_COOKED_MEAT);
         simpleItem(ModItems.ICHTHYOSAURUS_COMMUNIS_DNA);
         simpleItem(ModItems.ICHTHYOSAURUS_COMMUNIS_SAC);
+        withExistingParent(ModItems.ICHTHYOSAURUS_COMMUNIS_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
 
         simpleItem(ModItems.KNIGHTIA_EOCAENA_STONE_FOSSIL);
         simpleItem(ModItems.KNIGHTIA_EOCAENA_DNA);
@@ -162,6 +165,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.TYLOSAURUS_PRORIGER_RIBCAGE_FOSSIL);
         simpleItem(ModItems.TYLOSAURUS_PRORIGER_FIN_FOSSIL);
         simpleItem(ModItems.TYLOSAURUS_PRORIGER_DNA);
+        withExistingParent(ModItems.TYLOSAURUS_PRORIGER_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
 
         simpleItem(ModItems.LIMESTONE_ANIMAL_FOSSIL);
         simpleItem(ModItems.LIMESTONE_PLANT_FOSSIL);

@@ -1,6 +1,7 @@
 package net.voxabyssus.paleofauna.item;
 
 import net.minecraft.world.item.Item;
+import net.minecraftforge.common.ForgeSpawnEggItem;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -12,6 +13,10 @@ import net.voxabyssus.paleofauna.item.custom.AquaticSacItem;
 public class    ModItems {
     public static final DeferredRegister<Item> ITEMS =
             DeferredRegister.create(ForgeRegistries.ITEMS, Paleofauna.MOD_ID);
+
+    public static final RegistryObject<Item> DEINONYCHUS_ANTIRRHOPUS_SPAWN_EGG = ITEMS.register("deinonychus_antirrhopus_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.DEINONYCHUS_ANTIRRHOPUS, 0x613e33, 0xb08c6f,
+                    new Item.Properties()));
 
     public static final RegistryObject<Item> DEINONYCHUS_ANTIRRHOPUS_SKULL_FOSSIL = ITEMS.register("deinonychus_antirrhopus_skull_fossil",
             () -> new Item(new Item.Properties()));
@@ -38,6 +43,10 @@ public class    ModItems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> GUANLONG_WUCAII_DNA = ITEMS.register("guanlong_wucaii_dna",
             () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> HERRERASAURUS_ISCHIGUALASTENSIS_SPAWN_EGG = ITEMS.register("herrerasaurus_ischigualastensis_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.HERRERASAURUS_ISCHIGUALASTENSIS, 0xaa957d, 0x79543d,
+                    new Item.Properties()));
 
     public static final RegistryObject<Item> HERRERASAURUS_ISCHIGUALASTENSIS_SKULL_FOSSIL = ITEMS.register("herrerasaurus_ischigualastensis_skull_fossil",
             () -> new Item(new Item.Properties()));
@@ -244,6 +253,10 @@ public class    ModItems {
     public static final RegistryObject<Item> ICHTHYODECTES_CTENODON_DNA = ITEMS.register("ichthyodectes_ctenodon_dna",
             () -> new Item(new Item.Properties()));
 
+    public static final RegistryObject<Item> ICHTHYOSAURUS_COMMUNIS_SPAWN_EGG = ITEMS.register("ichthyosaurus_communis_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.ICHTHYOSAURUS_COMMUNIS, 0xa5cbc8, 0x223438,
+                    new Item.Properties()));
+
     public static final RegistryObject<Item> ICHTHYOSAURUS_COMMUNIS_SAC = ITEMS.register("ichthyosaurus_communis_sac",
            () -> new AquaticSacItem(new Item.Properties(),
                    () -> ModEntities.ICHTHYOSAURUS_COMMUNIS.get()));
@@ -266,6 +279,10 @@ public class    ModItems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> KNIGHTIA_EOCAENA_DNA = ITEMS.register("knightia_eocaena_dna",
             () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> TYLOSAURUS_PRORIGER_SPAWN_EGG = ITEMS.register("tylosaurus_proriger_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.TYLOSAURUS_PRORIGER, 0x92573a, 0x251912,
+                    new Item.Properties()));
 
     public static final RegistryObject<Item> TYLOSAURUS_PRORIGER_SKULL_FOSSIL = ITEMS.register("tylosaurus_proriger_skull_fossil",
             () -> new Item(new Item.Properties()));

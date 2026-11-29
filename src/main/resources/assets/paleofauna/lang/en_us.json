@@ -5,6 +5,7 @@
   "item.paleofauna.deinonychus_antirrhopus_arm_fossil": "Deinonychus Antirrhopus Arm Fossil",
   "item.paleofauna.deinonychus_antirrhopus_leg_fossil": "Deinonychus Antirrhopus Leg Fossil",
   "item.paleofauna.deinonychus_antirrhopus_dna": "Deinonychus Antirrhopus DNA",
+  "item.paleofauna.deinonychus_antirrhopus_spawn_egg": "Deinonychus Antirrhopus Spawn Egg",
 
   "item.paleofauna.guanlong_wucaii_skull_fossil": "Guanlong Wucaii Skull Fossil",
   "item.paleofauna.guanlong_wucaii_vertebrae_fossil": "Guanlong Wucaii Vertebrae Fossil",
@@ -13,12 +14,13 @@
   "item.paleofauna.guanlong_wucaii_leg_fossil": "Guanlong Wucaii Leg Fossil",
   "item.paleofauna.guanlong_wucaii_dna": "Guanlong Wucaii DNA",
 
-  "item.paleofauna.herrerasaurus_ischigualasternsis_skull_fossil": "Herrerasaurus Ischigualastensis Skull Fossil",
-  "item.paleofauna.herrerasaurus_ischigualasternsis_vertebrae_fossil": "Herrerasaurus Ischigualastensis Vertebrae Fossil",
-  "item.paleofauna.herrerasaurus_ischigualasternsis_ribcage_fossil": "Herrerasaurus Ischigualastensis Ribcage Fossil",
-  "item.paleofauna.herrerasaurus_ischigualasternsis_arm_fossil": "Herrerasaurus Ischigualastensis Arm Fossil",
-  "item.paleofauna.herrerasaurus_ischigualasternsis_leg_fossil": "Herrerasaurus Ischigualastensis Leg Fossil",
-  "item.paleofauna.herrerasaurus_ischigualasternsis_dna": "Herrerasaurus Ischigualastensis DNA",
+  "item.paleofauna.herrerasaurus_ischigualastensis_skull_fossil": "Herrerasaurus Ischigualastensis Skull Fossil",
+  "item.paleofauna.herrerasaurus_ischigualastensis_vertebrae_fossil": "Herrerasaurus Ischigualastensis Vertebrae Fossil",
+  "item.paleofauna.herrerasaurus_ischigualastensis_ribcage_fossil": "Herrerasaurus Ischigualastensis Ribcage Fossil",
+  "item.paleofauna.herrerasaurus_ischigualastensis_arm_fossil": "Herrerasaurus Ischigualastensis Arm Fossil",
+  "item.paleofauna.herrerasaurus_ischigualastensis_leg_fossil": "Herrerasaurus Ischigualastensis Leg Fossil",
+  "item.paleofauna.herrerasaurus_ischigualastensis_dna": "Herrerasaurus Ischigualastensis DNA",
+  "item.paleofauna.herrerasaurus_ischigualastensis_spawn_egg": "Herrerasaurus Ischigualastensis Spawn Egg",
 
   "item.paleofauna.nanotyrannus_lancensis_skull_fossil": "Nanotyrannus Lancensis Skull Fossil",
   "item.paleofauna.nanotyrannus_lancensis_vertebrae_fossil": "Nanotyrannus Lancensis Vertebrae Fossil",
@@ -107,8 +109,8 @@
   "item.paleofauna.dsungaripterus_weii_wing_fossil": "Dsungaripterus Weii Wing Fossil",
   "item.paleofauna.dsungaripterus_weii_leg_fossil": "Dsungaripterus Weii Leg Fossil",
   "item.paleofauna.dsungaripterus_weii_dna": "Dsungaripterus Weii DNA",
-  "item.paleofauna.dsungaripterus_meat": "Dsungaripterus Weii Meat",
-  "item.paleofauna.dsungaripterus_cooked_meat": "Dsungaripterus Weii Cooked Meat",
+  "item.paleofauna.dsungaripterus_weii_meat": "Dsungaripterus Weii Meat",
+  "item.paleofauna.dsungaripterus_weii_cooked_meat": "Dsungaripterus Weii Cooked Meat",
 
   "item.paleofauna.tapejara_wellnhoferi_skull_fossil": "Tapejara Wellnhoferi Skull Fossil",
   "item.paleofauna.tapejara_wellnhoferi_vertebrae_fossil": "Tapejara Wellnhoferi Vertebrae Fossil",
@@ -131,6 +133,7 @@
   "item.paleofauna.ichthyosaurus_communis_meat": "Ichthyosaurus Communis Meat",
   "item.paleofauna.ichthyosaurus_communis_cooked_meat": "Ichthyosaurus Communis Cooked Meat",
   "item.paleofauna.ichthyosaurus_communis_sac": "Ichthyosaurus Communis Sac",
+  "item.paleofauna.ichthyosaurus_communis_spawn_egg": "Ichthyosaurus Communis Spawn Egg",
 
   "item.paleofauna.knightia_eocaena_stone_fossil": "Knightia Eocaena Stone Fossil",
   "item.paleofauna.knightia_eocaena_dna": "Knightia Eocaena DNA",
@@ -140,6 +143,7 @@
   "item.paleofauna.tylosaurus_proriger_ribcage_fossil": "Tylosaurus Proriger Ribcage Fossil",
   "item.paleofauna.tylosaurus_proriger_fin_fossil": "Tylosaurus Proriger Fin Fossil",
   "item.paleofauna.tylosaurus_proriger_dna": "Tylosaurus Proriger DNA",
+  "item.paleofauna.tylosaurus_proriger_spawn_egg": "Tylosaurus Proriger Spawn Egg",
 
   "item.paleofauna.limestone_animal_fossil": "Limestone Animal Fossil",
   "item.paleofauna.limestone_plant_fossil": "Limestone Plant Fossil",
@@ -195,7 +199,10 @@
 
   "block.paleofauna.extractor": "Extractor",
 
+  "entity.paleofauna.deinonychus_antirrhopus": "Deinonychus Antirrhopus",
+  "entity.paleofauna.herrerasaurus_ischigualastensis": "Herrerasaurus Ischigualastensis",
   "entity.paleofauna.ichthyosaurus_communis": "Ichthyosaurus Communis",
+  "entity.paleofauna.tylosaurus_proriger": "Tylosaurus Proriger",
 
   "creativetab.paleofauna_tab": "Paleofauna"
 }

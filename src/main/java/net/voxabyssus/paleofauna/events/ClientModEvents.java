@@ -6,6 +6,8 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.voxabyssus.paleofauna.Paleofauna;
 import net.voxabyssus.paleofauna.entity.ModEntities;
+import net.voxabyssus.paleofauna.entity.client.DeinonychusAntirrhopusRenderer;
+import net.voxabyssus.paleofauna.entity.client.HerrerasaurusIschigualastensisRenderer;
 import net.voxabyssus.paleofauna.entity.client.IchthyosaurusCommunisRenderer;
 import net.voxabyssus.paleofauna.entity.client.TylosaurusProrigerRenderer;
 
@@ -18,6 +20,15 @@ public class ClientModEvents {
 
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
+
+        event.registerEntityRenderer(
+                ModEntities.DEINONYCHUS_ANTIRRHOPUS.get(), DeinonychusAntirrhopusRenderer::new
+        );
+
+        event.registerEntityRenderer(
+                ModEntities.HERRERASAURUS_ISCHIGUALASTENSIS.get(), HerrerasaurusIschigualastensisRenderer::new
+        );
+
         event.registerEntityRenderer(
                 ModEntities.ICHTHYOSAURUS_COMMUNIS.get(), IchthyosaurusCommunisRenderer::new
         );
