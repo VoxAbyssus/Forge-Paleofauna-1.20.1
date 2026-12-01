@@ -1,5 +1,7 @@
 package net.voxabyssus.paleofauna.entity.custom;
 
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.EntityDataSerializers;
@@ -15,6 +17,7 @@ import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.voxabyssus.paleofauna.entity.ModEntities;
+import net.voxabyssus.paleofauna.entity.client.animators.HerrerasaurusIschigualastensisAnimator;
 
 public class HerrerasaurusIschigualastensisEntity extends Animal {
 
@@ -50,13 +53,47 @@ public class HerrerasaurusIschigualastensisEntity extends Animal {
     @Override
     protected void updateWalkAnimation(float pPartialTick) {
         float f;
-        if(this.getPose() == Pose.STANDING) {
-            f = Math.min(pPartialTick* 6F, 1f);
+        if (this.getPose() == Pose.STANDING) {
+            f = Math.min(pPartialTick * 6F, 1f);
         } else {
             f = 0f;
         }
 
-        this.walkAnimation.update(f,0.2f);
+        this.walkAnimation.update(f, 0.2f);
+    }
+
+    private boolean isMoreThanOneBlockAboveGround() {
+        for (int i = 1; i <= 2; i++) {
+            BlockPos checkPos = this.blockPosition().below(i);
+            if (!this.level().getBlockState(checkPos).getCollisionShape(this.level(), checkPos).isEmpty()) {
+                double groundY = checkPos.getY() + this.level().getBlockState(checkPos)
+                        .getCollisionShape(this.level(), checkPos).max(Direction.Axis.Y);
+                return (this.getY() - groundY) > 1.0D;
+            }
+        }
+        return true;
+    }
+
+    @Override
+    public void tick() {
+        super.tick();
+
+        if (!this.level().isClientSide()) {
+            double speedSqr = this.getDeltaMovement().horizontalDistanceSqr();
+            boolean swimmingInDeepWater = this.isInWater() && this.isMoreThanOneBlockAboveGround();
+
+            if (this.isSprinting() || speedSqr > 0.04) {
+                HerrerasaurusIschigualastensisAnimator.RUN.sendForEntity(this);
+            } else if (speedSqr > 1.0E-4) {
+                HerrerasaurusIschigualastensisAnimator.WALK.sendForEntity(this);
+            } else {
+                HerrerasaurusIschigualastensisAnimator.IDLE.sendForEntity(this);
+            }
+
+            if (swimmingInDeepWater) {
+                HerrerasaurusIschigualastensisAnimator.SWIM.sendForEntity(this);
+            }
+        }
     }
 
     @Override
