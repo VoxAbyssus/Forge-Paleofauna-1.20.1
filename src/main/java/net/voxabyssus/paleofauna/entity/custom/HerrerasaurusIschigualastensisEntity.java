@@ -77,11 +77,11 @@ public class HerrerasaurusIschigualastensisEntity extends Animal {
     @Override
     public void tick() {
         super.tick();
-
+    
         if (!this.level().isClientSide()) {
             double speedSqr = this.getDeltaMovement().horizontalDistanceSqr();
             boolean swimmingInDeepWater = this.isInWater() && this.isMoreThanOneBlockAboveGround();
-
+    
             if (this.isSprinting() || speedSqr > 0.04) {
                 HerrerasaurusIschigualastensisAnimator.playRun(this);
             } else if (speedSqr > 1.0E-4) {
@@ -89,7 +89,7 @@ public class HerrerasaurusIschigualastensisEntity extends Animal {
             } else {
                 HerrerasaurusIschigualastensisAnimator.playIdle(this);
             }
-
+    
             if (swimmingInDeepWater) {
                 HerrerasaurusIschigualastensisAnimator.playSwim(this);
             }
