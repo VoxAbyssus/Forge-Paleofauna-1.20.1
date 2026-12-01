@@ -83,15 +83,15 @@ public class HerrerasaurusIschigualastensisEntity extends Animal {
             boolean swimmingInDeepWater = this.isInWater() && this.isMoreThanOneBlockAboveGround();
 
             if (this.isSprinting() || speedSqr > 0.04) {
-                HerrerasaurusIschigualastensisAnimator.RUN.sendForEntity(this);
+                HerrerasaurusIschigualastensisAnimator.playRun(this);
             } else if (speedSqr > 1.0E-4) {
-                HerrerasaurusIschigualastensisAnimator.WALK.sendForEntity(this);
+                HerrerasaurusIschigualastensisAnimator.playWalk(this);
             } else {
-                HerrerasaurusIschigualastensisAnimator.IDLE.sendForEntity(this);
+                HerrerasaurusIschigualastensisAnimator.playIdle(this);
             }
 
             if (swimmingInDeepWater) {
-                HerrerasaurusIschigualastensisAnimator.SWIM.sendForEntity(this);
+                HerrerasaurusIschigualastensisAnimator.playSwim(this);
             }
         }
     }
