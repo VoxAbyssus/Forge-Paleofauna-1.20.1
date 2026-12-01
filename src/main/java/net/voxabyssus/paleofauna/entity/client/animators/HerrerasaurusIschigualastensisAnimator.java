@@ -1,10 +1,8 @@
 package net.voxabyssus.paleofauna.entity.client.animators;
 
-import mod.azure.azurelib.animation.AzCommand;
 import mod.azure.azurelib.animation.controller.AzAnimationController;
 import mod.azure.azurelib.animation.controller.AzAnimationControllerContainer;
 import mod.azure.azurelib.animation.impl.AzEntityAnimator;
-import mod.azure.azurelib.animation.layer.AzBoneMask;
 import mod.azure.azurelib.animation.play_behavior.AzPlayBehavior;
 import net.minecraft.resources.ResourceLocation;
 import net.voxabyssus.paleofauna.Paleofauna;
@@ -18,40 +16,22 @@ public class HerrerasaurusIschigualastensisAnimator extends AzEntityAnimator<Her
             "animations/herrerasaurus_ischigualastensis.animation.json"
     );
 
-    public static final AzCommand IDLE = AzCommand.create(
-            "base_controller",
-            "animation.herrerasaurus_ischigualastensis.idle",
-            AzPlayBehavior.LOOP
-    );
+    private static final String BASE_CONTROLLER = "base_controller";
+    private static final String SWIM_CONTROLLER = "swim_controller";
 
-    public static final AzCommand WALK = AzCommand.create(
-            "base_controller",
-            "animation.herrerasaurus_ischigualastensis.walk",
-            AzPlayBehavior.LOOP
-    );
-
-    public static final AzCommand RUN = AzCommand.create(
-            "base_controller",
-            "animation.herrerasaurus_ischigualastensis.run",
-            AzPlayBehavior.LOOP
-    );
-
-    public static final AzCommand SWIM = AzCommand.create(
-            "swim_controller",
-            "animation.herrerasaurus_ischigualastensis.swim",
-            AzPlayBehavior.LOOP
-    );
+    private static final String ANIM_IDLE = "animation.herrerasaurus_ischigualastensis.idle";
+    private static final String ANIM_WALK = "animation.herrerasaurus_ischigualastensis.walk";
+    private static final String ANIM_RUN = "animation.herrerasaurus_ischigualastensis.run";
+    private static final String ANIM_SWIM = "animation.herrerasaurus_ischigualastensis.swim";
 
     @Override
     public void registerControllers(AzAnimationControllerContainer<HerrerasaurusIschigualastensisEntity> animationControllerContainer) {
         animationControllerContainer.add(
-                AzAnimationController.<HerrerasaurusIschigualastensisEntity>builder(this, "base_controller")
+                AzAnimationController.<HerrerasaurusIschigualastensisEntity>builder(this, BASE_CONTROLLER)
                         .setTransitionLength(4)
                         .build(),
-                AzAnimationController.<HerrerasaurusIschigualastensisEntity>builder(this, "swim_controller")
+                AzAnimationController.<HerrerasaurusIschigualastensisEntity>builder(this, SWIM_CONTROLLER)
                         .setTransitionLength(4)
-                        .setBoneMask(AzBoneMask.only("body"))
-                        .setWeight(0.65f)
                         .build()
         );
     }
@@ -59,5 +39,44 @@ public class HerrerasaurusIschigualastensisAnimator extends AzEntityAnimator<Her
     @Override
     public @NotNull ResourceLocation getAnimationLocation(HerrerasaurusIschigualastensisEntity animatable) {
         return ANIMATIONS;
+    }
+
+    public static void playIdle(HerrerasaurusIschigualastensisEntity entity) {
+        playOnController(entity, BASE_CONTROLLER, ANIM_IDLE, AzPlayBehavior.LOOP);
+    }
+
+    public static void playWalk(HerrerasaurusIschigualastensisEntity entity) {
+        playOnController(entity, BASE_CONTROLLER, ANIM_WALK, AzPlayBehavior.LOOP);
+    }
+
+    public static void playRun(HerrerasaurusIschigualastensisEntity entity) {
+        playOnController(entity, BASE_CONTROLLER, ANIM_RUN, AzPlayBehavior.LOOP);
+    }
+
+    public static void playSwim(HerrerasaurusIschigualastensisEntity entity) {
+        playOnController(entity, SWIM_CONTROLLER, ANIM_SWIM, AzPlayBehavior.LOOP);
+    }
+
+    public static void stopSwim(HerrerasaurusIschigualastensisEntity entity) {
+        if (entity.getAnimator() instanceof HerrerasaurusIschigualastensisAnimator animator) {
+            var controller = animator.getAnimationControllerContainer().getOrNull(SWIM_CONTROLLER);
+            if (controller != null) {
+                controller.stop();
+            }
+        }
+    }
+
+    private static void playOnController(
+            HerrerasaurusIschigualastensisEntity entity,
+            String controllerName,
+            String animationName,
+            AzPlayBehavior playBehavior
+    ) {
+        if (entity.getAnimator() instanceof HerrerasaurusIschigualastensisAnimator animator) {
+            var controller = animator.getAnimationControllerContainer().getOrNull(controllerName);
+            if (controller != null) {
+                controller.playAnimation(animationName, playBehavior);
+            }
+        }
     }
 }
