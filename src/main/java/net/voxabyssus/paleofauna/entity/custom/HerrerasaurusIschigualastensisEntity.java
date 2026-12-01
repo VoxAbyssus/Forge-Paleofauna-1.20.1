@@ -6,7 +6,6 @@ import net.minecraft.network.syncher.EntityDataSerializers;
 import net.minecraft.network.syncher.SynchedEntityData;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.AgeableMob;
-import net.minecraft.world.entity.AnimationState;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Pose;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
@@ -16,7 +15,6 @@ import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.voxabyssus.paleofauna.entity.ModEntities;
-import org.jetbrains.annotations.Nullable;
 
 public class HerrerasaurusIschigualastensisEntity extends Animal {
 
@@ -49,34 +47,6 @@ public class HerrerasaurusIschigualastensisEntity extends Animal {
         this.goalSelector.addGoal(6, new RandomLookAroundGoal(this));
     }
 
-    // FINISH THE FUCKING ANIMATIONS VOX! gn!
-
-    @Override
-    public AgeableMob getBreedOffspring(ServerLevel pLevel, AgeableMob pOtherParent) {
-        return ModEntities.HERRERASAURUS_ISCHIGUALASTENSIS.get().create(pLevel);
-    }
-
-    public final AnimationState idleAnimationState = new AnimationState();
-    private int idleAnimationTimeout = 0;
-
-    @Override
-    public void tick() {
-        super.tick();
-
-        if(this.level().isClientSide()) {
-            setupAnimationStates();
-        }
-    }
-
-    private void setupAnimationStates () {
-        if(this.idleAnimationTimeout <= 0) {
-            this.idleAnimationTimeout = this.random.nextInt(40) + 80;
-            this.idleAnimationState.start(this.tickCount);
-        } else {
-            --this.idleAnimationTimeout;
-        }
-    }
-
     @Override
     protected void updateWalkAnimation(float pPartialTick) {
         float f;
@@ -87,6 +57,11 @@ public class HerrerasaurusIschigualastensisEntity extends Animal {
         }
 
         this.walkAnimation.update(f,0.2f);
+    }
+
+    @Override
+    public AgeableMob getBreedOffspring(ServerLevel pLevel, AgeableMob pOtherParent) {
+        return ModEntities.HERRERASAURUS_ISCHIGUALASTENSIS.get().create(pLevel);
     }
 
     @Override
@@ -118,5 +93,4 @@ public class HerrerasaurusIschigualastensisEntity extends Animal {
             this.setMale(pCompound.getBoolean("IsMale"));
         }
     }
-
 }
