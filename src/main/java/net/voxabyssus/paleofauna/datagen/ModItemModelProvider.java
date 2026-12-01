@@ -157,7 +157,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.ICHTHYOSAURUS_COMMUNIS_SAC);
         withExistingParent(ModItems.ICHTHYOSAURUS_COMMUNIS_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
 
-        simpleItem(ModItems.KNIGHTIA_EOCAENA_STONE_FOSSIL);
+        simpleItem(ModItems.KNIGHTIA_EOCAENA_STONE_SLAB);
         simpleItem(ModItems.KNIGHTIA_EOCAENA_DNA);
 
         simpleItem(ModItems.TYLOSAURUS_PRORIGER_SKULL_FOSSIL);
@@ -166,6 +166,10 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.TYLOSAURUS_PRORIGER_FIN_FOSSIL);
         simpleItem(ModItems.TYLOSAURUS_PRORIGER_DNA);
         withExistingParent(ModItems.TYLOSAURUS_PRORIGER_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
+
+        simpleItem(ModItems.MEGALOGRAPTUS_OHIOENSIS_STONE_SLAB);
+        simpleItem(ModItems.MEGALOGRAPTUS_OHIOENSIS_DNA);
+        withExistingParent(ModItems.MEGALOGRAPTUS_OHIOENSIS_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
 
         simpleItem(ModItems.LIMESTONE_ANIMAL_FOSSIL);
         simpleItem(ModItems.LIMESTONE_PLANT_FOSSIL);

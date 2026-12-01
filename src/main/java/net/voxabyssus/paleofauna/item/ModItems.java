@@ -275,7 +275,7 @@ public class    ModItems {
     public static final RegistryObject<Item> ICHTHYOSAURUS_COMMUNIS_DNA = ITEMS.register("ichthyosaurus_communis_dna",
             () -> new Item(new Item.Properties()));
 
-    public static final RegistryObject<Item> KNIGHTIA_EOCAENA_STONE_FOSSIL = ITEMS.register("knightia_eocaena_stone_fossil",
+    public static final RegistryObject<Item> KNIGHTIA_EOCAENA_STONE_SLAB = ITEMS.register("knightia_eocaena_stone_slab",
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> KNIGHTIA_EOCAENA_DNA = ITEMS.register("knightia_eocaena_dna",
             () -> new Item(new Item.Properties()));
@@ -293,6 +293,15 @@ public class    ModItems {
     public static final RegistryObject<Item> TYLOSAURUS_PRORIGER_FIN_FOSSIL = ITEMS.register("tylosaurus_proriger_fin_fossil",
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> TYLOSAURUS_PRORIGER_DNA = ITEMS.register("tylosaurus_proriger_dna",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> MEGALOGRAPTUS_OHIOENSIS_SPAWN_EGG = ITEMS.register("megalograptus_ohioensis_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.MEGALOGRAPTUS_OHIOENSIS, 0x2d407b, 0xab4a3d,
+                    new Item.Properties()));
+
+    public static final RegistryObject<Item> MEGALOGRAPTUS_OHIOENSIS_STONE_SLAB = ITEMS.register("megalograptus_ohioensis_stone_slab",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> MEGALOGRAPTUS_OHIOENSIS_DNA = ITEMS.register("megalograptus_ohioensis_dna",
             () -> new Item(new Item.Properties()));
 
     public static final RegistryObject<Item> LIMESTONE_ANIMAL_FOSSIL = ITEMS.register("limestone_animal_fossil",

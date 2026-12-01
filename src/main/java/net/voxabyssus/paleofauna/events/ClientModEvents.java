@@ -6,10 +6,7 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.voxabyssus.paleofauna.Paleofauna;
 import net.voxabyssus.paleofauna.entity.ModEntities;
-import net.voxabyssus.paleofauna.entity.client.DeinonychusAntirrhopusRenderer;
-import net.voxabyssus.paleofauna.entity.client.HerrerasaurusIschigualastensisRenderer;
-import net.voxabyssus.paleofauna.entity.client.IchthyosaurusCommunisRenderer;
-import net.voxabyssus.paleofauna.entity.client.TylosaurusProrigerRenderer;
+import net.voxabyssus.paleofauna.entity.client.*;
 
 @Mod.EventBusSubscriber(
         modid = Paleofauna.MOD_ID,
@@ -35,6 +32,10 @@ public class ClientModEvents {
 
         event.registerEntityRenderer(
                 ModEntities.TYLOSAURUS_PRORIGER.get(), TylosaurusProrigerRenderer::new
+        );
+
+        event.registerEntityRenderer(
+                ModEntities.MEGALOGRAPTUS_OHIOENSIS.get(), MegalograptusOhioensisRenderer::new
         );
     }
 }

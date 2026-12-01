@@ -7,10 +7,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.voxabyssus.paleofauna.Paleofauna;
-import net.voxabyssus.paleofauna.entity.custom.DeinonychusAntirrhopusEntity;
-import net.voxabyssus.paleofauna.entity.custom.HerrerasaurusIschigualastensisEntity;
-import net.voxabyssus.paleofauna.entity.custom.IchthyosaurusCommunisEntity;
-import net.voxabyssus.paleofauna.entity.custom.TylosaurusProrigerEntity;
+import net.voxabyssus.paleofauna.entity.custom.*;
 
 public class ModEntities {
     public static final DeferredRegister<EntityType<?>> ENTITY_TYPES =
@@ -31,6 +28,10 @@ public class ModEntities {
     public static final RegistryObject<EntityType<TylosaurusProrigerEntity>> TYLOSAURUS_PRORIGER =
             ENTITY_TYPES.register("tylosaurus_proriger", () -> EntityType.Builder.of(TylosaurusProrigerEntity::new, MobCategory.WATER_CREATURE)
                     .sized(2f, 1f).build("tylosaurus_proriger"));
+
+    public static final RegistryObject<EntityType<MegalograptusOhioensisEntity>> MEGALOGRAPTUS_OHIOENSIS =
+            ENTITY_TYPES.register("megalograptus_ohioensis", () -> EntityType.Builder.of(MegalograptusOhioensisEntity::new, MobCategory.CREATURE)
+                    .sized(2f, 1f).build("megalograptus_ohioensis"));
 
     public static void register(IEventBus eventBus) {
         ENTITY_TYPES.register(eventBus);

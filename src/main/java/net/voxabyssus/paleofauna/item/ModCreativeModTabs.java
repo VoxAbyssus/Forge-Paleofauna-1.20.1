@@ -171,12 +171,14 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.ICHTHYOSAURUS_COMMUNIS_RIBCAGE_FOSSIL.get());
                         pOutput.accept(ModItems.ICHTHYOSAURUS_COMMUNIS_FIN_FOSSIL.get());
 
-                        pOutput.accept(ModItems.KNIGHTIA_EOCAENA_STONE_FOSSIL.get());
+                        pOutput.accept(ModItems.KNIGHTIA_EOCAENA_STONE_SLAB.get());
 
                         pOutput.accept(ModItems.TYLOSAURUS_PRORIGER_SKULL_FOSSIL.get());
                         pOutput.accept(ModItems.TYLOSAURUS_PRORIGER_VERTEBRAE_FOSSIL.get());
                         pOutput.accept(ModItems.TYLOSAURUS_PRORIGER_RIBCAGE_FOSSIL.get());
                         pOutput.accept(ModItems.TYLOSAURUS_PRORIGER_FIN_FOSSIL.get());
+
+                        pOutput.accept(ModItems.MEGALOGRAPTUS_OHIOENSIS_STONE_SLAB.get());
 
                         pOutput.accept(ModItems.DEINONYCHUS_ANTIRRHOPUS_DNA.get());
                         pOutput.accept(ModItems.GUANLONG_WUCAII_DNA.get());
@@ -202,12 +204,17 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.KNIGHTIA_EOCAENA_DNA.get());
                         pOutput.accept(ModItems.TYLOSAURUS_PRORIGER_DNA.get());
 
+                        pOutput.accept(ModItems.MEGALOGRAPTUS_OHIOENSIS_DNA.get());
+
                         pOutput.accept(ModItems.ICHTHYOSAURUS_COMMUNIS_SAC.get());
 
                         pOutput.accept(ModItems.DEINONYCHUS_ANTIRRHOPUS_SPAWN_EGG.get());
                         pOutput.accept(ModItems.HERRERASAURUS_ISCHIGUALASTENSIS_SPAWN_EGG.get());
+
                         pOutput.accept(ModItems.ICHTHYOSAURUS_COMMUNIS_SPAWN_EGG.get());
                         pOutput.accept(ModItems.TYLOSAURUS_PRORIGER_SPAWN_EGG.get());
+
+                        pOutput.accept(ModItems.MEGALOGRAPTUS_OHIOENSIS_SPAWN_EGG.get());
 
                         pOutput.accept(ModBlocks.LIMESTONE.get());
                         pOutput.accept(ModBlocks.LIMESTONE_STAIRS.get());

@@ -135,7 +135,7 @@
   "item.paleofauna.ichthyosaurus_communis_sac": "Ichthyosaurus Communis Sac",
   "item.paleofauna.ichthyosaurus_communis_spawn_egg": "Ichthyosaurus Communis Spawn Egg",
 
-  "item.paleofauna.knightia_eocaena_stone_fossil": "Knightia Eocaena Stone Fossil",
+  "item.paleofauna.knightia_eocaena_stone_slab": "Knightia Eocaena Stone Slab",
   "item.paleofauna.knightia_eocaena_dna": "Knightia Eocaena DNA",
 
   "item.paleofauna.tylosaurus_proriger_skull_fossil": "Tylosaurus Proriger Skull Fossil",
@@ -144,6 +144,10 @@
   "item.paleofauna.tylosaurus_proriger_fin_fossil": "Tylosaurus Proriger Fin Fossil",
   "item.paleofauna.tylosaurus_proriger_dna": "Tylosaurus Proriger DNA",
   "item.paleofauna.tylosaurus_proriger_spawn_egg": "Tylosaurus Proriger Spawn Egg",
+
+  "item.paleofauna.megalograptus_ohioensis_stone_slab": "Megalograptus Ohioensis Stone Slab",
+  "item.paleofauna.megalograptus_ohioensis_dna": "Megalograptus Ohioensis DNA",
+  "item.paleofauna.megalograptus_ohioensis_spawn_egg": "Megalograptus Ohioensis Spawn Egg",
 
   "item.paleofauna.limestone_animal_fossil": "Limestone Animal Fossil",
   "item.paleofauna.limestone_plant_fossil": "Limestone Plant Fossil",
@@ -200,9 +204,16 @@
   "block.paleofauna.extractor": "Extractor",
 
   "entity.paleofauna.deinonychus_antirrhopus": "Deinonychus Antirrhopus",
+  "entity.paleofauna.guanlong_wucaii": "Guanlong Wucaii",
   "entity.paleofauna.herrerasaurus_ischigualastensis": "Herrerasaurus Ischigualastensis",
+  "entity.paleofauna.nanotyrannus_lancensis": "Nanotyrannus Lancensis",
+  "entity.paleofauna.suchomimus_tenerensis": "Suchomimus Tenerensis",
+  "entity.paleofauna.tyrannotitan_chubutensis": "Tyrannotitan Chubutensis",
+
   "entity.paleofauna.ichthyosaurus_communis": "Ichthyosaurus Communis",
   "entity.paleofauna.tylosaurus_proriger": "Tylosaurus Proriger",
+
+  "entity.paleofauna.megalograptus_ohioensis": "Megalograptus Ohioensis",
 
   "creativetab.paleofauna_tab": "Paleofauna"
 }
