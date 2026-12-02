@@ -4,6 +4,7 @@ import mod.azure.azurelib.animation.controller.AzAnimationController;
 import mod.azure.azurelib.animation.controller.AzAnimationControllerContainer;
 import mod.azure.azurelib.animation.impl.AzEntityAnimator;
 import mod.azure.azurelib.animation.play_behavior.AzPlayBehavior;
+import mod.azure.azurelib.animation.play_behavior.AzPlayBehaviors;
 import net.minecraft.resources.ResourceLocation;
 import net.voxabyssus.paleofauna.Paleofauna;
 import net.voxabyssus.paleofauna.entity.custom.HerrerasaurusIschigualastensisEntity;
@@ -42,19 +43,19 @@ public class HerrerasaurusIschigualastensisAnimator extends AzEntityAnimator<Her
     }
 
     public static void playIdle(HerrerasaurusIschigualastensisEntity entity) {
-        playOnController(entity, BASE_CONTROLLER, ANIM_IDLE, AzPlayBehavior.LOOP);
+        playOnController(entity, BASE_CONTROLLER, ANIM_IDLE, AzPlayBehaviors.LOOP);
     }
 
     public static void playWalk(HerrerasaurusIschigualastensisEntity entity) {
-        playOnController(entity, BASE_CONTROLLER, ANIM_WALK, AzPlayBehavior.LOOP);
+        playOnController(entity, BASE_CONTROLLER, ANIM_WALK, AzPlayBehaviors.LOOP);
     }
 
     public static void playRun(HerrerasaurusIschigualastensisEntity entity) {
-        playOnController(entity, BASE_CONTROLLER, ANIM_RUN, AzPlayBehavior.LOOP);
+        playOnController(entity, BASE_CONTROLLER, ANIM_RUN, AzPlayBehaviors.LOOP);
     }
 
     public static void playSwim(HerrerasaurusIschigualastensisEntity entity) {
-        playOnController(entity, SWIM_CONTROLLER, ANIM_SWIM, AzPlayBehavior.LOOP);
+        playOnController(entity, SWIM_CONTROLLER, ANIM_SWIM, AzPlayBehaviors.LOOP);
     }
 
     public static void stopSwim(HerrerasaurusIschigualastensisEntity entity) {
@@ -75,7 +76,7 @@ public class HerrerasaurusIschigualastensisAnimator extends AzEntityAnimator<Her
         if (entity.getAnimator() instanceof HerrerasaurusIschigualastensisAnimator animator) {
             var controller = animator.getAnimationControllerContainer().getOrNull(controllerName);
             if (controller != null) {
-                controller.playAnimation(animationName, playBehavior);
+                controller.layAnimation(animationName, playBehavior);
             }
         }
     }
